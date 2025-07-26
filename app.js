@@ -3,6 +3,7 @@ import mongoose from "mongoose"; // conecta a mongo db
 import express from "express"; // crea servidores
 import dotenv from "dotenv"; // llama las variables de 
 import cors from "cors"; // Da seguridad
+import { test } from "./backend/controllers/alumnos.controller.js";
 
 dotenv.config(); // Acceder a la configuracion de dotenv
 
@@ -20,3 +21,5 @@ app.use(cors()); //Seguridad en el servidor
 app.listen(4000, ()=>{
     console.log("se escucha el servidor")
 }) // Verificando funcionalidad del servidor
+
+test();
